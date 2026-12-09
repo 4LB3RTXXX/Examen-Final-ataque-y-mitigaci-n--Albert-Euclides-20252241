@@ -25,7 +25,7 @@
 - [📁 Estructura del repositorio](#-estructura-del-repositorio)
 - [⏯️ Enlace del video](https://www.youtube.com/watch?v=_Ze09S9TDRE)
 ---
-## ⏯️ Enlace del video (https://www.youtube.com/watch?v=_Ze09S9TDRE)
+## ⏯️ Enlace del video [VIDEO](https://www.youtube.com/watch?v=_Ze09S9TDRE)
 ---
 ## 🎯 Propósito
 
