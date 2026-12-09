@@ -25,7 +25,8 @@
 - [📁 Estructura del repositorio](#-estructura-del-repositorio)
 - [⏯️ Enlace del video](https://www.youtube.com/watch?v=_Ze09S9TDRE)
 ---
-
+## ⏯️ Enlace del video (https://www.youtube.com/watch?v=_Ze09S9TDRE)
+---
 ## 🎯 Propósito
 
 El escenario coloca una aplicación interna (DVWA) sirviendo sus sesiones sobre un canal sin cifrar. Un atacante dentro del mismo segmento de red, con acceso a un puerto espejo del switch, intercepta la cookie de sesión de la víctima y la reutiliza para acceder sin contraseña (*session hijacking*). Después se aplica un hardening de la aplicación (HTTPS + atributos de cookie + bloqueo de HTTP) y se comprueba en vivo que el mismo ataque deja de ser viable.
