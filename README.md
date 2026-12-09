@@ -23,7 +23,7 @@
 - [🔒 Mitigación: HTTPS + Secure + HttpOnly + bloqueo de HTTP](#-mitigación-https--secure--httponly--bloqueo-de-http)
 - [✅ Comprobación: repetir el ataque sobre HTTPS](#-comprobación-repetir-el-ataque-sobre-https)
 - [📁 Estructura del repositorio](#-estructura-del-repositorio)
-[Enlace del video](https://www.youtube.com/watch?v=_Ze09S9TDRE)
+- [⏯️ Enlace del video](https://www.youtube.com/watch?v=_Ze09S9TDRE)
 ---
 
 ## 🎯 Propósito
