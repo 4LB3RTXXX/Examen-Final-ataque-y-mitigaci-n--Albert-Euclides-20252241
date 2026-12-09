@@ -23,7 +23,7 @@
 - [🔒 Mitigación: HTTPS + Secure + HttpOnly + bloqueo de HTTP](#-mitigación-https--secure--httponly--bloqueo-de-http)
 - [✅ Comprobación: repetir el ataque sobre HTTPS](#-comprobación-repetir-el-ataque-sobre-https)
 - [📁 Estructura del repositorio](#-estructura-del-repositorio)
-
+[Enlace del video](https://www.youtube.com/watch?v=_Ze09S9TDRE)
 ---
 
 ## 🎯 Propósito
@@ -119,7 +119,8 @@ http.cookie or http.request.method == "POST"
 **Prueba 07 — Firewall activo, puerto 80 bloqueado y 443 permitido:**
 [![Firewall](images/07-mitigacion-config.png)](images/07-mitigacion-config.png)
 
-**Prueba 08 — Acceso HTTPS con certificado autofirmado aceptado:**
+**Prueba 08 — Mitigación aplicada en vivo y verificación inmediata de que el puerto 80 ya no responde:**
+[![Verificación bloqueo HTTP](images/08-verificacion-bloqueo-http.png)](images/08-verificacion-bloqueo-http.png)
 Verificado por línea de comandos (`curl -k https://10.22.41.10/dvwa/login.php`), respuesta 200 con el formulario de login servido correctamente sobre TLS.
 
 ---
